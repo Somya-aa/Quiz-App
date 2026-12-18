@@ -105,4 +105,4 @@ Percentage: 80.00%
 
 ## Learning Outcome
 
-This project helped strengthen my understanding of Python programming fundamentals and provided hands-on experience with user interaction, data structures, and program logic. Future versions will expand the project into a full-stack web application using Flask, HTML, and CSS.
+This project helped strengthen my understanding of Python programming fundamentals and provided hands-on experience with user interaction, data structures, and program logic. Future versions will expand the project into a full-stack web application using Flask, HTML, and css.
